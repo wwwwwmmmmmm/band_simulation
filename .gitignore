@@ -1,0 +1,11 @@
+.godot/
+*.translation
+
+# 忽略以后打包导出的游戏安装包（防止仓库爆炸）
+export_presets.cfg
+/builds/
+/exports/
+
+# 忽略系统自动生成的垃圾文件
+.DS_Store
+Thumbs.db

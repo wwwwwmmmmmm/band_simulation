@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://owf63sm0wla0"]
+
+[ext_resource type="Script" uid="uid://jvjiu3gd2wte" path="res://scripts/Dialogue_System.gd" id="1_v25ke"]
+[ext_resource type="Texture2D" uid="uid://di52q2ukboc6x" path="res://pictures/main_role_picture.png" id="2_ido8x"]
+[ext_resource type="Shader" uid="uid://c1m1ioi4th166" path="res://dialogue_demo.gdshader" id="2_w8vjn"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_anugt"]
+shader = ExtResource("2_w8vjn")
+shader_parameter/lod = 2.50000011875
+shader_parameter/mix_color = Color(1, 1, 1, 0.3019608)
+
+[node name="Dialogue_System" type="Control" unique_id=2117462118]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_v25ke")
+default_sprite = ExtResource("2_ido8x")
+
+[node name="CharacterSprite" type="TextureRect" parent="." unique_id=589106808]
+layout_mode = 1
+offset_left = 40.0
+offset_top = 269.0
+offset_right = 210.0
+offset_bottom = 492.0
+expand_mode = 2
+stretch_mode = 5
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1538572748]
+material = SubResource("ShaderMaterial_anugt")
+layout_mode = 1
+offset_left = 1.0
+offset_top = 434.0
+offset_right = 1150.0
+offset_bottom = 658.0
+
+[node name="ContentLabel" type="Label" parent="." unique_id=477596863]
+layout_mode = 1
+offset_left = 347.0
+offset_top = 464.0
+offset_right = 798.0
+offset_bottom = 590.0
+theme_override_colors/font_color = Color(0.9846819, 0.19986239, 0.3099626, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NameLabel" type="Label" parent="." unique_id=1898762676]
+layout_mode = 0
+offset_left = 326.0
+offset_top = 488.0
+offset_right = 366.0
+offset_bottom = 512.0

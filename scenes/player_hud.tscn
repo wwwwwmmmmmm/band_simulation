@@ -1,0 +1,130 @@
+[gd_scene format=3 uid="uid://vfpxeundmbc1"]
+
+[ext_resource type="Script" uid="uid://c7la4getr0m40" path="res://scripts/player_hud.gd" id="1_onocx"]
+[ext_resource type="Texture2D" uid="uid://di52q2ukboc6x" path="res://pictures/main_role_picture.png" id="2_tok2a"]
+[ext_resource type="Texture2D" uid="uid://b0epw5caj2xfq" path="res://icon/生命.png" id="3_s25gh"]
+[ext_resource type="Texture2D" uid="uid://chhpprak3pc3d" path="res://icon/体力劳动者.png" id="4_ujnyd"]
+[ext_resource type="Texture2D" uid="uid://c34ik14ciol4n" path="res://icon/精神科.png" id="5_lqhkl"]
+[ext_resource type="Texture2D" uid="uid://c1lvjwsbgsixi" path="res://icon/影响力.png" id="6_8y7rk"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_50hf8"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mta0a"]
+bg_color = Color(0.7921569, 0.0627451, 0.011764706, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7yc75"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aiaqn"]
+bg_color = Color(0.8768064, 0.71211386, 0.14274856, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hpbnu"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hdl38"]
+bg_color = Color(0.0992748, 0.6992903, 0.9242961, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3pvjt"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ke71k"]
+bg_color = Color(0.9867977, 0.42011642, 0.57845384, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[node name="PlayerHUD" type="CanvasLayer" unique_id=1656196252]
+script = ExtResource("1_onocx")
+
+[node name="AvatarButton" type="TextureRect" parent="." unique_id=1902123233]
+offset_right = 132.0
+offset_bottom = 132.0
+texture = ExtResource("2_tok2a")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="StatsPanel" type="PanelContainer" parent="." unique_id=642476338]
+offset_left = 117.0
+offset_right = 226.0
+offset_bottom = 120.0
+mouse_filter = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="StatsPanel" unique_id=1197525373]
+layout_mode = 2
+
+[node name="Row1" type="HBoxContainer" parent="StatsPanel/VBoxContainer" unique_id=1935617196]
+layout_mode = 2
+
+[node name="IconHealth" type="TextureRect" parent="StatsPanel/VBoxContainer/Row1" unique_id=2040410375]
+layout_mode = 2
+texture = ExtResource("3_s25gh")
+expand_mode = 2
+
+[node name="BarHealth" type="ProgressBar" parent="StatsPanel/VBoxContainer/Row1" unique_id=1906643368]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/background = SubResource("StyleBoxFlat_50hf8")
+theme_override_styles/fill = SubResource("StyleBoxFlat_mta0a")
+value = 80.0
+
+[node name="Row2" type="HBoxContainer" parent="StatsPanel/VBoxContainer" unique_id=1681002481]
+layout_mode = 2
+
+[node name="IconStamina" type="TextureRect" parent="StatsPanel/VBoxContainer/Row2" unique_id=1011638365]
+layout_mode = 2
+texture = ExtResource("4_ujnyd")
+expand_mode = 2
+
+[node name="BarStamina" type="ProgressBar" parent="StatsPanel/VBoxContainer/Row2" unique_id=481242741]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/background = SubResource("StyleBoxFlat_7yc75")
+theme_override_styles/fill = SubResource("StyleBoxFlat_aiaqn")
+value = 20.0
+
+[node name="Row3" type="HBoxContainer" parent="StatsPanel/VBoxContainer" unique_id=942504603]
+layout_mode = 2
+
+[node name="IconMental" type="TextureRect" parent="StatsPanel/VBoxContainer/Row3" unique_id=1890146879]
+layout_mode = 2
+texture = ExtResource("5_lqhkl")
+expand_mode = 2
+
+[node name="BarMental" type="ProgressBar" parent="StatsPanel/VBoxContainer/Row3" unique_id=1241248833]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/background = SubResource("StyleBoxFlat_hpbnu")
+theme_override_styles/fill = SubResource("StyleBoxFlat_hdl38")
+value = 30.0
+
+[node name="Row4" type="HBoxContainer" parent="StatsPanel/VBoxContainer" unique_id=602094517]
+layout_mode = 2
+
+[node name="IconInfluence" type="TextureRect" parent="StatsPanel/VBoxContainer/Row4" unique_id=1815069011]
+layout_mode = 2
+texture = ExtResource("6_8y7rk")
+expand_mode = 2
+
+[node name="BarInfluence" type="ProgressBar" parent="StatsPanel/VBoxContainer/Row4" unique_id=671656453]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/background = SubResource("StyleBoxFlat_3pvjt")
+theme_override_styles/fill = SubResource("StyleBoxFlat_ke71k")
+value = 70.0
+
+[connection signal="mouse_entered" from="AvatarButton" to="." method="_on_avatar_button_mouse_entered"]
+[connection signal="mouse_exited" from="AvatarButton" to="." method="_on_avatar_button_mouse_exited"]

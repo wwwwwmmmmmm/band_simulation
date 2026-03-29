@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cg17shm48jt04"]
+
+[ext_resource type="Script" uid="uid://bcjyi52svgxqn" path="res://scripts/room.gd" id="1_xftba"]
+[ext_resource type="Texture2D" uid="uid://borjcilnmkhqg" path="res://pictures/rock_background.png" id="2_ul7mo"]
+[ext_resource type="PackedScene" uid="uid://vfpxeundmbc1" path="res://scenes/player_hud.tscn" id="3_14vil"]
+[ext_resource type="PackedScene" uid="uid://owf63sm0wla0" path="res://scenes/Dialogue_System.tscn" id="3_25kxl"]
+
+[node name="room" type="Node2D" unique_id=1721425884]
+script = ExtResource("1_xftba")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1186025237]
+position = Vector2(610.00006, 360.25)
+scale = Vector2(0.44395605, 0.45960912)
+texture = ExtResource("2_ul7mo")
+
+[node name="PlayerHUD" parent="." unique_id=1656196252 instance=ExtResource("3_14vil")]
+
+[node name="Dialogue_System" parent="." unique_id=2117462118 instance=ExtResource("3_25kxl")]
+
+[editable path="Dialogue_System"]
